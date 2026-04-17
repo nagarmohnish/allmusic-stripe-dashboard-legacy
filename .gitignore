@@ -1,0 +1,8 @@
+Allmusic_12m_txn.csv
+*.csv
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+.claude/
